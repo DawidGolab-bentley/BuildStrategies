@@ -1,0 +1,341 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<BuildStrategy  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../BentleyBuild/BuildStrategy.xsd">
+
+    <!-- Please alphabetize -->
+    <RemoteRepository Name="atp-ecom"                           Address="https://bentleycs@dev.azure.com/bentleycs/b99845a0-2736-4a16-93c3-66dfb505be1e/_git/atp-ecom" />
+    <RemoteRepository Name="BCCEditor"                          Address="http://vancouver.hgbranches.bentley.com/GeoDesktop/BCCEditor" />
+    <RemoteRepository Name="Bentley"                            Address="http://vancouver.hgbranches.bentley.com/util/bentleylib" />
+    <RemoteRepository Name="bentley-copilot"                    Address="https://github.com/iTwin/bentley-copilot.git"/>
+    <RemoteRepository Name="BentleyView"                        Address="https://bentleycs@dev.azure.com/bentleycs/b99845a0-2736-4a16-93c3-66dfb505be1e/_git/BentleyView"/>
+    <RemoteRepository Name="Bmake"                              Address="https://bentleycs@dev.azure.com/bentleycs/DevInfrastructure/_git/Bmake" />
+    <RemoteRepository Name="Csmap"                              Address="https://bentleycs@dev.azure.com/bentleycs/b99845a0-2736-4a16-93c3-66dfb505be1e/_git/Csmap" />
+    <RemoteRepository Name="CivilProductSDK"                    Address="https://bentleycs@dev.azure.com/bentleycs/Civil/_git/CivilProductSDK" />
+    <RemoteRepository Name="ConcreteDesignCenter"               Address="https://bentleycs@dev.azure.com/bentleycs/b801a493-2c4a-4fe7-bf1f-c5241e4defff/_git/ConcreteDesignCenter" />
+    <RemoteRepository Name="ConcreteDesignCodes"                Address="https://bentleycs@dev.azure.com/bentleycs/b801a493-2c4a-4fe7-bf1f-c5241e4defff/_git/ConcreteDesignCodes" />
+    <RemoteRepository Name="ConnectionDesignFramework"          Address="https://bentleycs@dev.azure.com/bentleycs/EngSim/_git/ConnectionDesignFramework" />
+    <RemoteRepository Name="DgnPlatformTestData"                Address="https://bentleycs@dev.azure.com/bentleycs/b99845a0-2736-4a16-93c3-66dfb505be1e/_git/PPDgnPlatformTestData" Path="data"/>
+    <RemoteRepository Name="Descartes"                          Address="https://bentleycs@dev.azure.com/bentleycs/b99845a0-2736-4a16-93c3-66dfb505be1e/_git/Descartes" />
+    <RemoteRepository Name="DescartesStandAlone"                Address="http://vancouver.hgbranches.bentley.com/GeoDesktop/DescartesStandAlone" />
+    <RemoteRepository Name="DgnThumbnailProvider"               Address="https://bentleycs@dev.azure.com/bentleycs/b99845a0-2736-4a16-93c3-66dfb505be1e/_git/DgnThumbnailProvider" />
+    <RemoteRepository Name="DgnPreviewHandler"                  Address="https://bentleycs@dev.azure.com/bentleycs/b99845a0-2736-4a16-93c3-66dfb505be1e/_git/DgnPreviewHandler" />
+    <RemoteRepository Name="DIATestAutomation"                  Address="https://bentleycs@dev.azure.com/bentleycs/b801a493-2c4a-4fe7-bf1f-c5241e4defff/_git/TestAutomation" />
+    <RemoteRepository Name="EcfTestData"                        Address="https://bentleycs@dev.azure.com/bentleycs/b99845a0-2736-4a16-93c3-66dfb505be1e/_git/ECFTestdata" />
+    <RemoteRepository Name="ECStandards"                        Address="https://bentleycs@dev.azure.com/bentleycs/b99845a0-2736-4a16-93c3-66dfb505be1e/_git/ECStandards" />
+    <RemoteRepository Name="Eula"                               Address="https://bentleycs@dev.azure.com/bentleycs/Common/_git/Eula" />
+    <RemoteRepository Name="GeomLibsTestData"                   Address="https://bentleycs@dev.azure.com/bentleycs/b99845a0-2736-4a16-93c3-66dfb505be1e/_git/GeomlibsTestData" />
+    <RemoteRepository Name="GeoModeler"                         Address="https://bentleycs@dev.azure.com/bentleycs/b801a493-2c4a-4fe7-bf1f-c5241e4defff/_git/GeoModeler" />
+    <RemoteRepository Name="IegBin-CM2_4_3_1"                   Address=":sspi:iegcommon-serv.bentley.com:/iegcommon-root" Path="iegbin/CM2/Mesher_v4_3_1" />
+    <RemoteRepository Name="IFPowerPlatformExtension"           Address="https://bentleycs@dev.azure.com/bentleycs/Common/_git/IFPowerPlatformExtension" />
+    <RemoteRepository Name="IModelJsInterop"                    Address="https://bentleycs@dev.azure.com/bentleycs/b801a493-2c4a-4fe7-bf1f-c5241e4defff/_git/IModelJsInterop" />
+    <RemoteRepository Name="InstallFramework"                   Address="https://bentleycs@dev.azure.com/bentleycs/b2bd7430-e3bb-40c0-96c9-1cb65b588563/_git/InstallFramework" />
+    <RemoteRepository Name="Ism"                                Address="https://bentleycs@dev.azure.com/bentleycs/b801a493-2c4a-4fe7-bf1f-c5241e4defff/_git/Ism" />
+    <RemoteRepository Name="InteropDevEnv"                      Address="https://bentleycs@dev.azure.com/bentleycs/b801a493-2c4a-4fe7-bf1f-c5241e4defff/_git/InteropDevEnv" />
+    <RemoteRepository Name="ismrevitlink"                       Address="https://bentleycs@dev.azure.com/bentleycs/b801a493-2c4a-4fe7-bf1f-c5241e4defff/_git/IsmRevitLink" />
+    <RemoteRepository Name="ismrsslink"                         Address="https://bentleycs@dev.azure.com/bentleycs/b801a493-2c4a-4fe7-bf1f-c5241e4defff/_git/IsmRssLink" />
+    <RemoteRepository Name="Ism-samples"                        Address="https://bentleycs@dev.azure.com/bentleycs/b801a493-2c4a-4fe7-bf1f-c5241e4defff/_git/Ism-samples" />
+    <RemoteRepository Name="iTwinServicesAddin"                 Address="https://bentleycs@dev.azure.com/bentleycs/b801a493-2c4a-4fe7-bf1f-c5241e4defff/_git/iTwinServicesAddin" />
+    <RemoteRepository Name="l10n-buildstrategies"               Address="https://bentleycs@dev.azure.com/bentleycs/L10n/_git/l10n-buildstrategies"/>
+    <RemoteRepository Name="LibSrcVancouver"                    Address="https://bentleycs@dev.azure.com/bentleycs/b99845a0-2736-4a16-93c3-66dfb505be1e/_git/LibSrcVancouver"/>
+    <RemoteRepository Name="LEGION"                             Address="https://bentleycs@dev.azure.com/bentleycs/Mobility/_git/LEGION"/>
+    <RemoteRepository Name="LEGIONThirdParty"                   Address="https://bentleycs@dev.azure.com/bentleycs/Mobility/_git/LEGION_Third_Party" />
+    <RemoteRepository Name="LEGIONUserGuides"                   Address="https://bentleycs@dev.azure.com/bentleycs/Mobility/_git/LEGION_User_Guides" />
+    <RemoteRepository Name="MicroStation"                       Address="https://bentleycs@dev.azure.com/bentleycs/b99845a0-2736-4a16-93c3-66dfb505be1e/_git/MicroStation" />
+    <RemoteRepository Name="Martianizertool"                    Address="https://bentleycs@dev.azure.com/bentleycs/L10n/_git/Martianizertool"/>
+    <RemoteRepository Name="ModelSync"                          Address="https://bentleycs@dev.azure.com/bentleycs/58b22e0c-7815-41a9-9b32-a1a8348c1a7e/_git/ModelSync"/>
+    <RemoteRepository Name="Mstnappdata"                        Address="https://bentleycs@dev.azure.com/bentleycs/b99845a0-2736-4a16-93c3-66dfb505be1e/_git/MstnAppData" />
+    <RemoteRepository Name="mstn-local-sync"                    Address="https://bentleycs@dev.azure.com/bentleycs/iModelTechnologies/_git/mstn-local-sync"/>
+    <RemoteRepository Name="OpenBridgeDesignerSuite"            Address="http://vancouver.hgbranches.bentley.com/util/BridgeEnterpriseSuite/" />
+    <RemoteRepository Name="OpenBridgeModeler"                  Address="http://vancouver.hgbranches.bentley.com/pbmodeler/bridgemodeler/"/>
+    <RemoteRepository Name="OpenRailDesigner"                   Address="https://bentleycs@dev.azure.com/bentleycs/Civil/_git/OpenRailDesigner" />
+    <RemoteRepository Name="OpenRailOverheadLineDesigner"       Address="https://bentleycs@dev.azure.com/bentleycs/Civil/_git/OpenRailOverheadLineDesigner" />
+    <RemoteRepository Name="OpenRoadsDesigner"                  Address="https://bentleycs@dev.azure.com/bentleycs/Civil/_git/OpenRoadsDesigner" />
+    <RemoteRepository Name="OpenSiteDesigner"                   Address="https://bentleycs@dev.azure.com/bentleycs/Civil/_git/OpenSiteDesigner" />
+    <RemoteRepository Name="OpenSitePlus"                       Address="https://bentleycs@dev.azure.com/bentleycs/Civil-iTwin/_git/Booster" />
+    <RemoteRepository Name="OpenTunnel"                         Address="http://otd-vancouver.hgbranches.bentley.com/pbmodeler/OpenTunnel" />
+    <RemoteRepository Name="Platformtech"                       Address="http://vancouver.hgbranches.bentley.com/platformtech/platformtech" />
+    <RemoteRepository Name="PrgTest"                            Address="https://bentleycs@dev.azure.com/bentleycs/ReleaseServices/_git/PRGTestProduct" />
+    <RemoteRepository Name="pwdi"                               Address="https://bentleycs@dev.azure.com/bentleycs/78513967-8d25-4ec6-8c79-0158a3c8109a/_git/pwdi" />
+    <RemoteRepository Name="RamConnectionElements"              Address="https://bentleycs@dev.azure.com/bentleycs/EngSim/_git/RamConnectionElements" />
+    <RemoteRepository Name="SACS"                               Address="https://bentleycs@dev.azure.com/bentleycs/b801a493-2c4a-4fe7-bf1f-c5241e4defff/_git/SACS" />
+    <RemoteRepository Name="BentleyComplianceIntelligence"      Address="https://bentleycs@dev.azure.com/bentleycs/b801a493-2c4a-4fe7-bf1f-c5241e4defff/_git/BentleyComplianceIntelligence" />
+    <RemoteRepository Name="PowerPlatform"                      Address="https://bentleycs@dev.azure.com/bentleycs/b99845a0-2736-4a16-93c3-66dfb505be1e/_git/PowerPlatform" />
+    <RemoteRepository Name="PowerPlatformBuildStrategies"       Address="https://bentleycs@dev.azure.com/bentleycs/b99845a0-2736-4a16-93c3-66dfb505be1e/_git/PowerPlatformBuildStrategies" />
+    <RemoteRepository Name="PowerPlatformSDK"                   Address="https://bentleycs@dev.azure.com/bentleycs/b99845a0-2736-4a16-93c3-66dfb505be1e/_git/PowerPlatformSDK" />
+    <RemoteRepository Name="PowerPlatformPython"                Address="https://bentleycs@dev.azure.com/bentleycs/b99845a0-2736-4a16-93c3-66dfb505be1e/_git/PowerPlatformPython" />
+    <RemoteRepository Name="PPBase"                             Address="https://bentleycs@dev.azure.com/bentleycs/b99845a0-2736-4a16-93c3-66dfb505be1e/_git/PPBase" />
+    <RemoteRepository Name="RfaTools"                           Address="https://bentleycs@dev.azure.com/bentleycs/PowerPlatform/_git/RfaTools" />
+    <RemoteRepository Name="qvision5"                           Address="https://bentleycs@dev.azure.com/bentleycs/b99845a0-2736-4a16-93c3-66dfb505be1e/_git/qvision5" />
+    <RemoteRepository Name="RamConcept"                         Address="https://bentleycs@dev.azure.com/bentleycs/b801a493-2c4a-4fe7-bf1f-c5241e4defff/_git/RamConcept" />
+    <RemoteRepository Name="Redist-DotNetFramework_472"         Address="rsync-vcs1.bentley.com::thirdparty"         Path="InstallerSupport\DotNetFramework\4.7.2\*.exe"/>
+    <RemoteRepository Name="Redist-DotNetFramework_48"          Address="rsync-vcs1.bentley.com::thirdparty"         Path="InstallerSupport\DotNetFramework\4.8\*.exe"/>
+    <RemoteRepository Name="RfaTools"                           Address="https://bentleycs@dev.azure.com/bentleycs/PowerPlatform/_git/RfaTools" />
+    <RemoteRepository Name="RMBridge"                           Address="http://rmbridge-head.hgbranches.bentley.com/rmbridge/rmdev-bb" />
+    <RemoteRepository Name="SharedMesher"                       Address="https://bentleycs@dev.azure.com/bentleycs/b801a493-2c4a-4fe7-bf1f-c5241e4defff/_git/SharedMesher" />
+    <RemoteRepository Name="SharedReports"                      Address="https://bentleycs@dev.azure.com/bentleycs/b801a493-2c4a-4fe7-bf1f-c5241e4defff/_git/SharedReports" />
+    <RemoteRepository Name="SoilVision"                         Address="https://bentleycs@dev.azure.com/bentleycs/b801a493-2c4a-4fe7-bf1f-c5241e4defff/_git/SoilVision" />
+    <RemoteRepository Name="SPC"                                Address="https://bentleycs@dev.azure.com/bentleycs/b801a493-2c4a-4fe7-bf1f-c5241e4defff/_git/SPC" />
+    <RemoteRepository Name="StaadPro"                           Address="https://bentleycs@dev.azure.com/bentleycs/b801a493-2c4a-4fe7-bf1f-c5241e4defff/_git/StaadPro" />
+    <RemoteRepository Name="StaadProTests"                      Address="https://bentleycs@dev.azure.com/bentleycs/b801a493-2c4a-4fe7-bf1f-c5241e4defff/_git/StaadProTests" />
+    <RemoteRepository Name="staadx"                             Address="https://bentleycs@dev.azure.com/bentleycs/b801a493-2c4a-4fe7-bf1f-c5241e4defff/_git/SPPM" />
+    <RemoteRepository Name="SteelDesignCodes"                   Address="https://bentleycs@dev.azure.com/bentleycs/b801a493-2c4a-4fe7-bf1f-c5241e4defff/_git/SteelDesignCodes" />
+    <RemoteRepository Name="StructuralWorksuiteHub"             Address="https://bentleycs@dev.azure.com/bentleycs/b801a493-2c4a-4fe7-bf1f-c5241e4defff/_git/StructuralWorksuiteHub" />
+    <RemoteRepository Name="StructuralMath"                     Address="https://bentleycs@dev.azure.com/bentleycs/b801a493-2c4a-4fe7-bf1f-c5241e4defff/_git/StructuralMath" />
+    <RemoteRepository Name="StructuralUtilities"                Address="https://bentleycs@dev.azure.com/bentleycs/b801a493-2c4a-4fe7-bf1f-c5241e4defff/_git/StructuralUtilities" />
+    <RemoteRepository Name="sxengine"                           Address="https://bentleycs@dev.azure.com/bentleycs/EngSim/_git/sxengine" />
+    <RemoteRepository Name="sxp"                                Address="https://bentleycs@dev.azure.com/bentleycs/b801a493-2c4a-4fe7-bf1f-c5241e4defff/_git/Sxp" />
+    <RemoteRepository Name="Telerik"                            Address="https://bentleycs@dev.azure.com/bentleycs/b99845a0-2736-4a16-93c3-66dfb505be1e/_git/Telerik/" />
+    <RemoteRepository Name="Thirdparty-actiprosoftware-2022.1"  Address="http://vancouver.hgbranches.bentley.com/thirdparty/actiprosoftware-2022.1" />
+    <RemoteRepository Name="tools-cspell"                       Address="https://bentleycs@dev.azure.com/bentleycs/b801a493-2c4a-4fe7-bf1f-c5241e4defff/_git/tools-cspell" />
+    <RemoteRepository Name="TranskitTools"                      Address="https://bentleycs@dev.azure.com/bentleycs/8940363f-8e25-4630-81f0-dff0cb0568aa/_git/TranskitTools" />
+
+    <RemoteRepository Name="BentleyBuild"                       Address="https://bentleycs@dev.azure.com/bentleycs/Common/_git/BentleyBuild" />
+    <RemoteRepository Name="BsiCommon"                          Address="https://bentleycs@dev.azure.com/bentleycs/Common/_git/bsicommon" />
+    <RemoteRepository Name="BuildStrategies"                    Address="https://bentleycs@dev.azure.com/bentleycs/Common/_git/BuildStrategies" />
+    <RemoteRepository Name="Bsitools-Anycpu"                    Address="http://vancouver.hgbranches.bentley.com/bsitools/anycpu" />
+    <RemoteRepository Name="Bsitools-Cwrsync"                   Address="http://base.hgbranches.bentley.com/bsitools/cwrsync" />
+    <RemoteRepository Name="Bsitools-Doxygen"                   Address="http://base.hgbranches.bentley.com/bsitools/doxygen" />
+    <RemoteRepository Name="Bsitools-Fxcop"                     Address="http://base.hgbranches.bentley.com/bsitools/fxcop" />
+    <RemoteRepository Name="Bsitools-Nasm_2.10"                 Address="http://vancouver.hgbranches.bentley.com/bsitools/nasm_2.10" />
+    <RemoteRepository Name="Bsitools-Ncover_1.5.8"              Address="http://base.hgbranches.bentley.com/bsitools/ncover_1.5.8" />
+    <RemoteRepository Name="Bsitools-NuGet"                     Address="http://base.hgbranches.bentley.com/bsitools/nuget" />
+    <RemoteRepository Name="Bsitools-Nunit_2.2.6"               Address="http://base.hgbranches.bentley.com/bsitools/nunit_2.2.6" />
+    <RemoteRepository Name="Bsitools-Nunit_2.5.10"              Address="http://base.hgbranches.bentley.com/bsitools/nunit_2.5.10" />
+    <RemoteRepository Name="Bsitools-Nunit_2.6.4"               Address="http://base.hgbranches.bentley.com/bsitools/nunit_2.6.4" />
+    <RemoteRepository Name="bsitools-microsoft-credential-provider" Address="http://base.hgbranches.bentley.com/bsitools/microsoft_credential_provider"/>
+    <RemoteRepository Name="Bsitools-Rhinomocks_3.5"            Address="http://base.hgbranches.bentley.com/bsitools/rhinomocks_3.5" />
+    <RemoteRepository Name="Bsitools-Sandcastle"                Address="http://base.hgbranches.bentley.com/bsitools/sandcastle" />
+    <RemoteRepository Name="Bsitools-WinX86"                    Address="http://vancouver.hgbranches.bentley.com/bsitools/winX86" />
+    <RemoteRepository Name="Bsitools-Wix_3.11.2"                Address="https://bentleycs@dev.azure.com/bentleycs/b2bd7430-e3bb-40c0-96c9-1cb65b588563/_git/wix-3-11-2" />
+    <RemoteRepository Name="Bsitools-Wix_3.14.0"                Address="https://bentleycs@dev.azure.com/bentleycs/b2bd7430-e3bb-40c0-96c9-1cb65b588563/_git/wix-3-14-0" />
+    <RemoteRepository Name="Bsitools-7zip_9.20"                 Address="http://base.hgbranches.bentley.com/bsitools/7zip_9.20" />
+    <RemoteRepository Name="BsiScripts"                         Address="https://bentleycs@dev.azure.com/bentleycs/Common/_git/bsiscripts" />
+
+    <LocalRepository Name="BentleyBuild"                        Type="Git"  Directory="${SrcRoot}BentleyBuild"/>
+    <LocalRepository Name="BentleyView"                         Type="Git"  Directory="${SrcRoot}BentleyView"/>
+    <LocalRepository Name="BsiCommon"                           Type="Git"  Directory="${SrcRoot}bsicommon"/>
+    <LocalRepository Name="BuildStrategies"                     Type="Git"  Directory="${SrcRoot}BuildStrategies"/>
+    <LocalRepository Name="Bsitools-Anycpu"                     Type="Hg"   Directory="${SrcRoot}bsitools/anycpu" />
+    <LocalRepository Name="Bsitools-Cwrsync"                    Type="Hg"   Directory="${SrcRoot}bsitools/cwrsync"/>
+    <LocalRepository Name="bsitools-microsoft-credential-provider" Type="Hg" Directory="${SrcRoot}bsitools/microsoft_credential_provider"/>
+    <LocalRepository Name="Bsitools-WinX86"                     Type="Hg"   Directory="${SrcRoot}bsitools/winX86" />
+    <LocalRepository Name="BsiScripts"                          Type="Git"   Directory="${SrcRoot}toolcache/BsiScripts" />
+
+    <RemoteRepository Name="Bentley"                            Address="http://vancouver.hgbranches.bentley.com/util/bentleylib" />
+    <RemoteRepository Name="BentleyUnitTests"                   Address="http://vancouver.hgbranches.bentley.com/util/BentleyUnitTests" />
+    <RemoteRepository Name="Util-gtest"                         Address="http://vancouver.hgbranches.bentley.com/util/gtest" />
+    <RemoteRepository Name="Util-lib"                           Address="http://vancouver.hgbranches.bentley.com/util/lib" />
+
+    <LocalRepository Name="Bentley"                             Type="Hg"   Directory="${SrcRoot}Bentley" />
+    <LocalRepository Name="bentley-copilot"                     Type="Git"  Directory="${SrcRoot}bentley-copilot" />
+    <LocalRepository Name="BentleyUnitTests"                    Type="Hg"   Directory="${SrcRoot}BentleyUnitTests" />
+    <LocalRepository Name="Util-gtest"                          Type="Hg"   Directory="${SrcRoot}util/gtest" />
+    <LocalRepository Name="Util-Lib"                            Type="Hg"   Directory="${SrcRoot}util/lib" />
+
+
+    <RemoteRepository Name="AdoPipelineMultiplatform"           Address="https://bentleycs@dev.azure.com/bentleycs/DevInfrastructure/_git/AdoPipelineMultiplatform"/>
+    <LocalRepository Name="AdoPipelineMultiplatform"            Type="Git"      Directory="${SrcRoot}AdoPipelineMultiplatform"/>
+
+    <RemoteRepository Name="AdoPipelineTesting"                 Address="https://bentleycs@dev.azure.com/bentleycs/DevInfrastructure/_git/AdoPipelineTesting"/>
+    <LocalRepository Name="AdoPipelineTesting"                  Type="Git"      Directory="${SrcRoot}AdoPipelineTesting"/>
+
+    <RemoteRepository Name="ADINA"                              Address="https://bentleycs@dev.azure.com/bentleycs/EngSim/_git/ADINA"/>
+    <LocalRepository Name="ADINA"                               Type="Git"      Directory="${SrcRoot}ADINA"/>
+
+    <RemoteRepository Name="SharedAnalysisEngine"               Address="https://bentleycs@dev.azure.com/bentleycs/EngSim/_git/SharedAnalysisEngine"/>
+    <LocalRepository Name="SharedAnalysisEngine"                Type="Git"      Directory="${SrcRoot}SharedAnalysisEngine"/> 
+
+    <RemoteRepository Name="EasyPower"                          Address="https://bentleycs@dev.azure.com/bentleycs/EasyPower/_git/EasyPower"/>
+    <LocalRepository Name="EasyPower"                           Type="Git"      Directory="${SrcRoot}EasyPower"/>
+
+    <RemoteRepository Name="InternalServerLicensing"            Address="https://bentleycs@dev.azure.com/bentleycs/EngineeringApplications/_git/InternalServerLicensing" />
+    <LocalRepository Name="InternalServerLicensing"             Type="Git" Directory="${SrcRoot}InternalServerLicensing" />
+
+    <RemoteRepository Name="OpenSection"                        Address="https://bentleycs@dev.azure.com/bentleycs/EngSim/_git/OpenSection" />
+    <LocalRepository Name="OpenSection"                         Type="Git" Directory="${SrcRoot}OpenSection" />
+
+    <RemoteRepository Name="AutoPipeVessel"                     Address="https://bentleycs@dev.azure.com/bentleycs/EngSim/_git/AutoPipeVessel"/>
+    <LocalRepository Name="AutoPipeVessel"                      Type="Git"      Directory="${SrcRoot}AutoPipeVessel"/>
+
+    <RemoteRepository Name="MOMAX"                              Address="https://bentleycs@dev.azure.com/bentleycs/EngSim/_git/MOMAX" />
+    <LocalRepository Name="MOMAX"                               Type="Git" Directory="${SrcRoot}MOMAX" />
+    <RemoteRepository Name="AnalysisGridService"                Address="https://bentleycs@dev.azure.com/bentleycs/EngSim/_git/AnalysisGridService" />
+    <LocalRepository Name="AnalysisGridService"                 Type="Git" Directory="${SrcRoot}AnalysisGridService" />
+
+    <RemoteRepository Name="ramss"                              Address="https://bentleycs@dev.azure.com/bentleycs/EngSim/_git/ramss"/>
+    <LocalRepository Name="ramss"                               Type="Git"      Directory="${SrcRoot}ramss"/>
+
+    <RemoteRepository Name="RamFEA"                             Address="https://bentleycs@dev.azure.com/bentleycs/EngSim/_git/RamFEA" />
+    <LocalRepository Name="RamFEA"                              Type="Git" Directory="${SrcRoot}RamFEA" />
+
+    <RemoteRepository Name="CivilLibSrc"                        Address="https://bentleycs@dev.azure.com/bentleycs/Civil/_git/CivilLibSrc" />
+    <LocalRepository Name="CivilLibSrc"                         Type="Git" Directory="${SrcRoot}CivilLibSrc" />
+
+    <RemoteRepository Name="CivilBuildTools"                    Address="https://bentleycs@dev.azure.com/bentleycs/Civil/_git/CivilBuildTools" />
+    <LocalRepository Name="CivilBuildTools"                     Type="Git" Directory="${SrcRoot}CivilBuildTools" />
+
+    <RemoteRepository Name="CivilPlatform"                      Address="https://bentleycs@dev.azure.com/bentleycs/Civil/_git/CivilPlatform" />
+    <LocalRepository Name="CivilPlatform"                       Type="Git" Directory="${SrcRoot}CivilPlatform" />
+
+    <!-- OpenFlows repositories -->
+    <RemoteRepository Name="DWSanitaryTestSuiteModels"          Address="https://bentleycs@dev.azure.com/bentleycs/Water%20Infrastructure/_git/DWSanitaryTestSuiteModels" />
+    <RemoteRepository Name="DWStormTestSuiteModels"             Address="https://bentleycs@dev.azure.com/bentleycs/Water%20Infrastructure/_git/DWStormTestSuiteModels" />
+    <RemoteRepository Name="GenericTestSuiteModels"             Address="https://bentleycs@dev.azure.com/bentleycs/Water%20Infrastructure/_git/GenericTestSuiteModels" />
+    <RemoteRepository Name="GVFConvexTestSuiteModels"           Address="https://bentleycs@dev.azure.com/bentleycs/Water%20Infrastructure/_git/GVFConvexTestSuiteModels" />
+    <RemoteRepository Name="GVFRationalTestSuiteModels"         Address="https://bentleycs@dev.azure.com/bentleycs/Water%20Infrastructure/_git/GVFRationalTestSuiteModels" />
+    <RemoteRepository Name="GVFRationalUKTestSuiteModels"       Address="https://bentleycs@dev.azure.com/bentleycs/Water%20Infrastructure/_git/GVFRationalUKTestSuiteModels" />
+    <RemoteRepository Name="HAMMERTestSuiteModels"              Address="https://bentleycs@dev.azure.com/bentleycs/Water%20Infrastructure/_git/HAMMERTestSuiteModels" />
+    <RemoteRepository Name="InletsTestSuiteModels"              Address="https://bentleycs@dev.azure.com/bentleycs/Water%20Infrastructure/_git/InletsTestSuiteModels" />
+    <RemoteRepository Name="OpenFlows"                          Address="https://bentleycs@dev.azure.com/bentleycs/Water%20Infrastructure/_git/OpenFlows"/>
+    <RemoteRepository Name="OpenFlowsSamples"                   Address="https://bentleycs@dev.azure.com/bentleycs/Water%20Infrastructure/_git/OpenFlowsSamples"/>
+    <RemoteRepository Name="OpenFlowsIntegrationTestModels"     Address="https://bentleycs@dev.azure.com/bentleycs/Water%20Infrastructure/_git/OpenFlowsIntegrationTestModels"/>
+    <RemoteRepository Name="PondPackTestSuiteModels"            Address="https://bentleycs@dev.azure.com/bentleycs/Water%20Infrastructure/_git/PondPackTestSuiteModels" />
+    <RemoteRepository Name="PressureTestSuiteModels"            Address="https://bentleycs@dev.azure.com/bentleycs/Water%20Infrastructure/_git/PressureTestSuiteModels" />
+    <RemoteRepository Name="SWMMTestSuiteModels"                Address="https://bentleycs@dev.azure.com/bentleycs/Water%20Infrastructure/_git/SWMMTestSuiteModels" />
+    <RemoteRepository Name="UrbanFloodTestSuiteModels"          Address="https://bentleycs@dev.azure.com/bentleycs/Water%20Infrastructure/_git/UrbanFloodTestSuiteModels" />
+
+    <LocalRepository Name="DWSanitaryTestSuiteModels"           Type="Git" Directory="${SrcRoot}DWSanitaryTestSuiteModels"/>
+    <LocalRepository Name="DWStormTestSuiteModels"              Type="Git" Directory="${SrcRoot}DWStormTestSuiteModels"/>
+    <LocalRepository Name="GenericTestSuiteModels"              Type="Git" Directory="${SrcRoot}GenericTestSuiteModels"/>
+    <LocalRepository Name="GVFConvexTestSuiteModels"            Type="Git" Directory="${SrcRoot}GVFConvexTestSuiteModels"/>
+    <LocalRepository Name="GVFRationalTestSuiteModels"          Type="Git" Directory="${SrcRoot}GVFRationalTestSuiteModels"/>
+    <LocalRepository Name="GVFRationalUKTestSuiteModels"        Type="Git" Directory="${SrcRoot}GVFRationalUKTestSuiteModels"/>
+    <LocalRepository Name="HAMMERTestSuiteModels"               Type="Git" Directory="${SrcRoot}HAMMERTestSuiteModels"/>
+    <LocalRepository Name="InletsTestSuiteModels"               Type="Git" Directory="${SrcRoot}InletsTestSuiteModels"/>
+    <LocalRepository Name="OpenFlows"                           Type="Git" Directory="${SrcRoot}OpenFlows"/>
+    <LocalRepository Name="OpenFlowsSamples"                    Type="Git" Directory="${SrcRoot}OpenFlowsSamples"/>
+    <LocalRepository Name="OpenFlowsIntegrationTestModels"      Type="Git" Directory="${SrcRoot}OpenFlowsIntegrationTestModels"/>
+    <LocalRepository Name="PondPackTestSuiteModels"             Type="Git" Directory="${SrcRoot}PondPackTestSuiteModels"/>
+    <LocalRepository Name="PressureTestSuiteModels"             Type="Git" Directory="${SrcRoot}PressureTestSuiteModels"/>
+    <LocalRepository Name="SWMMTestSuiteModels"                 Type="Git" Directory="${SrcRoot}SWMMTestSuiteModels"/>
+    <LocalRepository Name="UrbanFloodTestSuiteModels"           Type="Git" Directory="${SrcRoot}UrbanFloodTestSuiteModels"/>
+
+    <!-- Please alphabetize -->
+    <LocalRepository Name="atp-ecom"                            Type="Git"  Directory="${SrcRoot}atp" />
+    <LocalRepository Name="BCCEditor"                           Type="Hg"   Directory="${SrcRoot}BCCEditor" />
+    <LocalRepository Name="Bentley"                             Type="Hg"   Directory="${SrcRoot}Bentley" />
+    <LocalRepository Name="bentley-copilot"                     Type="Git"  Directory="${SrcRoot}bentley-copilot" />
+    <LocalRepository Name="BentleyComplianceIntelligence"       Type="Git"  Directory="${SrcRoot}BentleyComplianceIntelligence" />
+    <LocalRepository Name="BentleyGeometryNet"                  Type="Hg"   Directory="${SrcRoot}BentleyGeometryNet" />
+    <LocalRepository Name="Bmake"                               Type="Git"  Directory="${SrcRoot}Bmake" />
+    <LocalRepository Name="Bsitools-Doxygen"                    Type="Hg"   Directory="${SrcRoot}bsitools/doxygen" />
+    <LocalRepository Name="Bsitools-Fxcop"                      Type="Hg"   Directory="${SrcRoot}bsitools/fxcop" />
+    <LocalRepository Name="Bsitools-Nasm_2.10"                  Type="Hg"   Directory="${SrcRoot}bsitools/nasm_2.10" />
+    <LocalRepository Name="Bsitools-Ncover_1.5.8"               Type="Hg"   Directory="${SrcRoot}bsitools/ncover_1.5.8" />
+    <LocalRepository Name="Bsitools-NuGet"                      Type="Hg"   Directory="${SrcRoot}bsitools/nuget" />
+    <LocalRepository Name="Bsitools-Nunit_2.2.6"                Type="Hg"   Directory="${SrcRoot}bsitools/nunit_2.2.6" />
+    <LocalRepository Name="Bsitools-Nunit_2.5.10"               Type="Hg"   Directory="${SrcRoot}bsitools/nunit_2.5.10" />
+    <LocalRepository Name="Bsitools-Nunit_2.6.4"                Type="Hg"   Directory="${SrcRoot}bsitools/nunit_2.6.4" />
+    <LocalRepository Name="Bsitools-Rhinomocks_3.5"             Type="Hg"   Directory="${SrcRoot}bsitools/rhinomocks_3.5" />
+    <LocalRepository Name="Bsitools-Sandcastle"                 Type="Hg"   Directory="${SrcRoot}bsitools/sandcastle" />
+    <LocalRepository Name="Bsitools-Wix_3.0.2925.0"             Type="Hg"   Directory="${SrcRoot}bsitools/wix_3.0.2925.0" />
+    <LocalRepository Name="Bsitools-Wix_3.0.3907.0"             Type="Hg"   Directory="${SrcRoot}bsitools/wix_3.0.3907.0" />
+    <LocalRepository Name="Bsitools-Wix_3.0.5419.0"             Type="Hg"   Directory="${SrcRoot}bsitools/wix_3.0.5419.0" />
+    <LocalRepository Name="Bsitools-Wix_3.5.2519.0"             Type="Hg"   Directory="${SrcRoot}bsitools/wix_3.5.2519.0" />
+    <LocalRepository Name="Bsitools-Wix_3.6.3303.0"             Type="Hg"   Directory="${SrcRoot}bsitools/wix_3.6.3303.0" />
+    <LocalRepository Name="Bsitools-Wix_3.7.1224.0"             Type="Hg"   Directory="${SrcRoot}bsitools/wix_3.7.1224.0" />
+    <LocalRepository Name="Bsitools-Wix_3.8.1128.0"             Type="Hg"   Directory="${SrcRoot}bsitools/wix_3.8.1128.0" />
+    <LocalRepository Name="Bsitools-Wix_3.10.1.2213"            Type="Hg"   Directory="${SrcRoot}bsitools/wix_3.10.1.2213" />
+    <LocalRepository Name="Bsitools-Wix_3.10.2.2516"            Type="Hg"   Directory="${SrcRoot}bsitools/wix_3.10.2.2516" />
+    <LocalRepository Name="Bsitools-Wix_3.10.3007.0"            Type="Hg"   Directory="${SrcRoot}bsitools/wix_3.10.3007.0"/>
+    <LocalRepository Name="Bsitools-Wix_3.11.1.2318"            Type="Hg"   Directory="${SrcRoot}bsitools/wix_3.11.1.2318"/>
+    <LocalRepository Name="Bsitools-Wix_3.11.2"                 Type="Git"  Directory="${SrcRoot}bsitools/wix_3.11.2"/>
+    <LocalRepository Name="Bsitools-Wix_3.14.0"                 Type="Git"  Directory="${SrcRoot}bsitools/wix_3.14.0"/>
+    <LocalRepository Name="Bsitools-7zip_9.20"                  Type="Hg"   Directory="${SrcRoot}bsitools/7zip_9.20" />
+    <LocalRepository Name="Csmap"                               Type="Git"  Directory="${SrcRoot}csmap" />
+    <LocalRepository Name="CivilProductSDK"                     Type="Git"  Directory="${SrcRoot}CivilProductSDK" />
+    <LocalRepository Name="ConcreteDesignCenter"                Type="Git"  Directory="${SrcRoot}ConcreteDesignCenter" />
+    <LocalRepository Name="ConcreteDesignCodes"                 Type="Git"  Directory="${SrcRoot}ConcreteDesignCodes" />
+    <LocalRepository Name="ConnectionDesignFramework"           Type="Git"  Directory="${SrcRoot}ConnectionDesignFramework" />
+    <LocalRepository Name="DgnPlatformTestData"                 Type="Git"  Directory="${SrcRoot}DgnPlatformTestData" />
+    <LocalRepository Name="Descartes"                           Type="Git"  Directory="${SrcRoot}Descartes" />
+    <LocalRepository Name="DescartesStandAlone"                 Type="Hg"   Directory="${SrcRoot}DescartesStandAlone" />
+    <LocalRepository Name="DgnPreviewHandler"                   Type="Git"  Directory="${SrcRoot}DgnPreviewHandler" />
+    <LocalRepository Name="DgnThumbnailProvider"                Type="Git"  Directory="${SrcRoot}DgnThumbnailProvider" />
+    <LocalRepository Name="DIATestAutomation"                   Type="Git"  Directory="${SrcRoot}DIATestAutomation" />
+    <LocalRepository Name="DgnPlatformNET"                      Type="Hg"   Directory="${SrcRoot}DgnPlatformNET" />
+    <LocalRepository Name="EcfTestData"                         Type="Git"  Directory="${SrcRoot}ecfTestData" />
+    <LocalRepository Name="ECStandards"                         Type="Git"  Directory="${SrcRoot}ECStandards" />
+    <LocalRepository Name="Eula"                                Type="Git"  Directory="${SrcRoot}Eula" PullToTip="true" />
+    <LocalRepository Name="GeoCoord"                            Type="Hg"   Directory="${SrcRoot}GeoCoord" />
+    <LocalRepository Name="GeoECSDK"                            Type="Git"  Directory="${SrcRoot}GeoECSDK" />
+    <LocalRepository Name="GeomLibsTestData"                    Type="Git"  Directory="${SrcRoot}GeomLibsTestData" />
+    <LocalRepository Name="GeoModeler"                          Type="Git"  Directory="${SrcRoot}GeoModeler" />
+    <LocalRepository Name="Geotech"                             Type="Git"  Directory="${SrcRoot}Geotech" />
+    <LocalRepository Name="IegBin-CM2_4_3_1"                    Type="Cvs"  Directory="${SrcRoot}iegbin\CM2\Mesher_v4_3_1" />
+    <LocalRepository Name="IFPowerPlatformExtension"            Type="Git"  Directory="${SrcRoot}IFPowerPlatformExtension" />
+    <LocalRepository Name="IModelJsInterop"                     Type="Git"  Directory="${SrcRoot}IModelJsInterop" />
+    <LocalRepository Name="InstallFramework"                    Type="Git"  Directory="${SrcRoot}InstallFramework" />
+    <LocalRepository Name="Ism"                                 Type="Git"  Directory="${SrcRoot}ism" />
+    <LocalRepository Name="InteropDevEnv"                       Type="Git"  Directory="${SrcRoot}InteropDevEnv"/>
+    <LocalRepository Name="ismrevitlink"                        Type="Git"  Directory="${SrcRoot}ismrevitlink" />
+    <LocalRepository Name="ismrsslink"                          Type="Git"  Directory="${SrcRoot}ismrsslink" />
+    <LocalRepository Name="Ism-samples"                         Type="Git"  Directory="${SrcRoot}ism-samples" />
+    <LocalRepository Name="iTwinServicesAddin"                  Type="Git"  Directory="${SrcRoot}iTwinServicesAddin" />
+    <LocalRepository Name="l10n-buildstrategies"                Type="Git"  Directory="${SrcRoot}l10n/l10n-buildstrategies"/>
+    <LocalRepository Name="LibSrcVancouver"                     Type="Git"  Directory="${SrcRoot}LibSrcVancouver" />
+    <LocalRepository Name="LEGION"                              Type="Git"  Directory="${SrcRoot}LEGION" />
+    <LocalRepository Name="LEGIONThirdParty"                    Type="Git"  Directory="${SrcRoot}LEGION_Third_Party" />
+    <LocalRepository Name="LEGIONUserGuides"                    Type="Git"  Directory="${SrcRoot}LEGION_User_Guides" />
+    <LocalRepository Name="MicroStation"                        Type="Git"  Directory="${SrcRoot}MicroStation" />
+    <LocalRepository Name="Martianizertool"                     Type="Git"  Directory="${SrcRoot}Martianizertool" />
+    <LocalRepository Name="ModelSync"                           Type="Git"  Directory="${SrcRoot}ModelSync" />
+    <LocalRepository Name="Mstnappdata"                         Type="Git"  Directory="${SrcRoot}mstnappdata" />
+    <LocalRepository Name="mstn-local-sync"                     Type="Git"  Directory="${SrcRoot}mstn-local-sync" />
+    <LocalRepository Name="OpenBridgeDesignerSuite"             Type="Hg"   Directory="${SrcRoot}OpenBridgeDesignerSuite" />
+    <LocalRepository Name="OpenRailDesigner"                    Type="Git"  Directory="${SrcRoot}OpenRailDesigner" />
+    <LocalRepository Name="OpenRailOverheadLineDesigner"        Type="Git"  Directory="${SrcRoot}OpenRailOverheadLineDesigner" />
+    <LocalRepository Name="OpenRoadsDesigner"                   Type="Git"  Directory="${SrcRoot}OpenRoadsDesigner" />
+    <LocalRepository Name="OpenSiteDesigner"                    Type="Git"  Directory="${SrcRoot}OpenSiteDesigner" />
+    <LocalRepository Name="OpenRoads"                           Type="Git"  Directory="${SrcRoot}OpenRoadsDesigner/OpenRoads" />
+    <LocalRepository Name="OpenSitePlus"                        Type="Git"  Directory="${SrcRoot}Booster" />
+    <LocalRepository Name="OpenTunnel"                          Type="Hg"   Directory="${SrcRoot}OpenTunnel" />
+    <LocalRepository Name="platformtech"                        Type="Hg"   Directory="${SrcRoot}platformtech" />
+    <LocalRepository Name="PPBase"                              Type="Git"  Directory="${SrcRoot}PPBase" />
+    <LocalRepository Name="PrgTest"                             Type="Git"  Directory="${SrcRoot}PrgTest" />
+    <LocalRepository Name="PowerPlatform"                       Type="Git"  Directory="${SrcRoot}PowerPlatform" />
+    <LocalRepository Name="PowerPlatformSDK"                    Type="Git"  Directory="${SrcRoot}PowerPlatformSDK" />
+    <LocalRepository Name="PowerPlatformBuildStrategies"        Type="Git"  Directory="${SrcRoot}PowerPlatformBuildStrategies" />
+    <LocalRepository Name="PowerProductConfig"                  Type="Git"  Directory="${SrcRoot}PowerProductConfig" />
+    <LocalRepository Name="PowerPlatformPython"                 Type="Git"  Directory="${SrcRoot}PowerPlatformPython" />
+    <LocalRepository Name="pwdi"                                Type="Git"  Directory="${SrcRoot}pwdi" />
+    <LocalRepository Name="qvision5"                            Type="Git"  Directory="${SrcRoot}qvision5" />
+    <LocalRepository Name="RamConcept"                          Type="Git"  Directory="${SrcRoot}ramconcept" />
+    <LocalRepository Name="RamConnectionElements"               Type="Git"  Directory="${SrcRoot}RamConnectionElements" />
+    <LocalRepository Name="Redist-DotNetFramework_472"          Type="Rsync" Directory="${SrcRoot}Redist/DotNetFramework_4.7.2"/>
+    <LocalRepository Name="Redist-DotNetFramework_48"           Type="Rsync" Directory="${SrcRoot}Redist/DotNetFramework_4.8"/>
+    <LocalRepository Name="RfaTools"                            Type="Git"  Directory="${SrcRoot}RfaTools" />
+    <LocalRepository Name="RMBridge"                            Type="Hg"   Directory="${SrcRoot}RMDev" />
+    <LocalRepository Name="SACS"                                Type="Git"  Directory="${SrcRoot}SACS" />
+    <LocalRepository Name="SharedMesher"                        Type="Git"  Directory="${SrcRoot}SharedMesher" />
+    <LocalRepository Name="SharedReports"                       Type="Git"  Directory="${SrcRoot}SharedReports" />
+    <LocalRepository Name="SoilVision"                          Type="Git"  Directory="${SrcRoot}SoilVision" />
+    <LocalRepository Name="SPC"                                 Type="Git"  Directory="${SrcRoot}SPC" />
+    <LocalRepository Name="SteelDesignCodes"                    Type="Git"  Directory="${SrcRoot}SteelDesignCodes" />
+    <LocalRepository Name="StaadPro"                            Type="Git"  Directory="${SrcRoot}StaadPro" />
+    <LocalRepository Name="StaadProTests"                       Type="Git"  Directory="${SrcRoot}StaadProTests" />
+    <LocalRepository Name="staadx"                              Type="Git"  Directory="${SrcRoot}staadx" />
+    <LocalRepository Name="StructuralWorksuiteHub"              Type="Git"  Directory="${SrcRoot}StructuralWorksuiteHub" />
+    <LocalRepository Name="StructuralMath"                      Type="Git"  Directory="${SrcRoot}StructuralMath" />
+    <LocalRepository Name="StructuralUtilities"                 Type="Git"  Directory="${SrcRoot}StructuralUtilities" />
+    <LocalRepository Name="sxengine"                            Type="Git"  Directory="${SrcRoot}sxengine" />
+    <LocalRepository Name="sxp"                                 Type="Git"  Directory="${SrcRoot}sxp" />
+    <LocalRepository Name="Telerik"                             Type="Git"  Directory="${SrcRoot}Telerik" />
+    <LocalRepository Name="TelerikWPF"                          Type="Git"  Directory="${SrcRoot}TelerikWPF" />
+    <LocalRepository Name="Thirdparty-actiprosoftware-2022.1"   Type="Hg"   Directory="${SrcRoot}thirdparty/actiprosoftware-2022.1" />
+    <LocalRepository Name="tools-cspell"                        Type="Git"  Directory="${SrcRoot}toolcache/tools-cspell" />
+    <LocalRepository Name="TranskitTools"                       Type="Git"  Directory="${SrcRoot}util/TranskitTools" />
+
+    <TransKitDirectory Name="TransKitTools"             Path="Tools"                />
+    <TransKitDirectory Name="TransKitLocalized"         Path="Localized\en"         />
+    <TransKitDirectory Name="TransKitScripts"           Path=""                     /> <!-- Top Level Scripts that use the TransKitTools.-->
+
+    <LocalRepository Name="OpenBridgeModeler"          Type="Hg"           Directory="${SrcRoot}BridgeModeler" />
+
+	<!-- <RemoteRepository Name="vue" Address="https://bentleycs@dev.azure.com/bentleycs/e-onsoftware/_git/vue" />
+	<LocalRepository Name="vue" Type="Git" Directory="${SrcRoot}vue" /> -->
+
+    <RemoteRepository Name="CivilLibSrc"                        Address="https://bentleycs@dev.azure.com/bentleycs/Civil/_git/CivilLibSrc" />
+    <LocalRepository Name="CivilLibSrc"                         Type="Git" Directory="${SrcRoot}CSharpConsoleApp" />
+
+</BuildStrategy>

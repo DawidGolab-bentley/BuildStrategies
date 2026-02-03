@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<BuildStrategy xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../BentleyBuild/BuildStrategy.xsd">
+
+    <!-- These elements describe where to get LKGs if PRG was going to harvest your part, and also where Firebug will push to, if necessary.  
+         Typically a part lists it's own LKGs, although in the rare case of multiple partfiles or for some libraries the LKGs will be stored with
+         another part. -->
+
+    <!-- Please alphabetize. -->
+
+
+
+    <LastKnownGoodServer Name="PrgLkgs" Type="rsync" Address="builds.bentley.com::prgbuilds\LKGOutput\$(name)\$(version)\$(platform)" Versioned="true"/>
+    <!-- This is used in PRG. -->
+    <LastKnownGoodServer Name="PrgBuildFileshare" Type="fileshare" Address="\\builds\prgbuilds-readonly\LKGOutput\$(name)\$(version)\$(platform)" Versioned="true"/>
+
+    <LastKnownGoodServer Name="BentleyCSPackages" Type="nuget" Address="https://pkgs.dev.azure.com/bentleycs/_packaging/Packages/nuget/v2" Versioned="true" CredentialProvider="Auto" />
+    <LastKnownGoodServer Name="BentleyCSLKGs"     Type="nuget" Address="https://pkgs.dev.azure.com/bentleycs/_packaging/LKGs/nuget/v2" Versioned="true" CredentialProvider="Auto" />
+
+    <!-- PackageReferences are restored (pulled) by dotnet itself and its mechanisms. Using this as a dummy for saving lkgs functionality. -->
+    <LastKnownGoodServer Name="PackageReferences" Type="nuget" Address="DummyPackageReferencesAddress" Versioned="true" CredentialProvider="Auto" />
+
+    <!-- When pulling to a BDF file we need to reset all the LKGs to come from the PRG server rather than the unversioned Firebug server. -->
+    <!-- This is needed for things like PointTools that pull from PRG LKGs even in Development when being used from LkgSource like PowerPlatform. -->
+    <DefaultLastKnownGoodSource BDFServer="PrgLkgs" />
+
+    <!-- PRG environment variables are of the form: LKGVersion_$(name)
+            Example:   LKGVersion_BentleyGeometryNet
+         The PRG variables are set to specify which version of the LKGs you want to consume.  
+         The variables take wildcards, so you can specify it like this:  set LKGVersion_BentleyGeometryNet=1-5-* 
+            
+         RSync server locations are constructed this way:  $(server)$(platform)$(Name)$(streamName)
+            Example:   prebuilts2.bentley.com::lkgs\Winx86\bentleygeometrynet\vancouver\
+         Fileshare (PRG) locations are constructed this way:  $(server)$(Name)$(version)$(platform)
+            Example:   \\builds\prgbuilds\LKGOutput\BentleyGeometryNet\1-5-2-19\Winx64\
+            
+        Type can be dev, firebug, or prg.  It gets changed with ForceLastKnownGood.  PRG and Firebug use this to set the server to the Firebug or PRG server. 
+    -->
+
+
+    <!-- !!!! !!!! LastKnownGoodSource Names MUST match your PrgOutputDir name on your top-level part! !!!! !!!! -->
+    <!-- Please alphabetize. -->
+   <LastKnownGoodSource Name="PackageReferences" Type="dev" DevServer="PackageReferences" FirebugServer="PackageReferences" PrgServer="PackageReferences" />
+
+    <!-- For debugging and testing purposes, it's also possible to declare the LKGs to come from a local directory.
+         This will just create symlinks, so you can change what is in your source local LKG directory and everything
+           that consumes it will change.
+         You should do this is _your_ strategy file, not here.  The format is like this:
+            <LastKnownGoodServer Name="MyLocalLKGs" Type="local" Address="d:\mylkgs\$(platform)\$(name)" />
+            <LastKnownGoodSource Name="BentleyGeometryNet"       DevServer="MyLocalLKGs" />
+         Under the directory you will need to have a directory for each platform you need: Winx86, WinX64, etc.  
+         If you are just working with 1 platform, then leave out $(platform) and all needed platforms will pull from 
+         the same place.  This works fine as long as you ignore the rest of them. For example:
+            <LastKnownGoodServer Name="MyLocalLKGs" Type="local" Address="d:\mylkgs\$(name)" />
+         Similarly, if you are working with LKGs from a single platform you can eliminate $(name).
+         
+         You will probably need to completely remove %SrcRoot%LastKnownGood before updating, else you will get errors about symlinking things that already exist.
+    -->
+
+</BuildStrategy>

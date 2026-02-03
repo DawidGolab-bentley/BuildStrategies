@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<BuildStrategy  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"  xsi:noNamespaceSchemaLocation="../BentleyBuild/BuildStrategy.xsd">
+
+    <!-- Minimal base strategy for simple console applications -->
+    
+    <!-- Import repository lists for BentleyBuild, bsicommon, etc. -->
+    <ImportStrategy Name="RepositoryLists" />
+    <ImportStrategy Name="LKGSources" />
+
+    <!-- Default toolsets for Windows platforms -->
+    <DefaultToolset Platform="x86" Toolset="VS2017" ToolVersion="14.16"/>
+    <DefaultToolset Platform="x64" Toolset="VS2017" ToolVersion="14.16"/>
+
+    <!-- Toolset part needed for C++ builds (BMake, compilers, etc.) -->
+    <!-- For C# only projects, this can be omitted but doesn't hurt to keep -->
+    <ToolsetPart Repository="bsicommon" PartFile="PublicSDK" PartName="BootStrapToolset"/>
+
+</BuildStrategy>

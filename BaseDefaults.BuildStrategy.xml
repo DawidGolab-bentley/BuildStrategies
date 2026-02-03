@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<BuildStrategy  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"  xsi:noNamespaceSchemaLocation="../BentleyBuild/BuildStrategy.xsd">
+    
+    <!-- This strategy file is here because we want to set up the defaults
+         before setting all the LKG sources.  Because they are in an ImportStrategy,
+         they happen before Defaults get read.  These XML files are read in clumps,
+         with the lines in the given clump being read sequentially. -->
+    <DefaultPartOptions BuildFromSource="Never" OnError="Stop"/>
+    <DefaultProvenance OnError="Warn" />
+</BuildStrategy>
